@@ -1,7 +1,9 @@
 
-** Bu örnekte Ogr isimli bir Abstract sınıf ve bu sınıfın içerisinde parametreli bir yapılandırıcı, set ve get metotlar, adSoyle() isimli bir metot ve bolum() isimli bir soyut metot tanımlanmıştır.**
-**Ardından ise MatOgr ve FenOgr sınıfları abstract olan Ogr sınıftan türetilmiştir. Bu sebeple bolum() isimli soyut metot MatOgr ve FenOgr sınıflarında tanımlanıp içini doldurulması gerekmektedir.**
-**BilgDestekli bir interface class oluşturulmuştur. Bu sınıfın içerisinde bilgisayardaYaz() ve bilgi(int a, int b) iki adet metot tanımlanmıştır. BilgDestekli interface sınıfı FenOgr isimli sınıfa implement edilmiştir. Bu sebeple FenOgr isimli sınıfımızda bilgisayardaYaz() ve bilgi(int a,int b) olan bu iki metot tanımlanarak bu metotların içi doldurulmak zorundadır. **
+Bu örnekte Ogr isimli bir Abstract sınıf ve bu sınıfın içerisinde parametreli bir yapılandırıcı, set ve get metotlar, adSoyle() isimli bir metot ve bolum() isimli bir soyut metot tanımlanmıştır.
+
+Ardından ise MatOgr ve FenOgr sınıfları abstract olan Ogr sınıftan türetilmiştir. Bu sebeple bolum() isimli soyut metot MatOgr ve FenOgr sınıflarında tanımlanıp içini doldurulması gerekmektedir.
+
+BilgDestekli bir interface class oluşturulmuştur. Bu sınıfın içerisinde bilgisayardaYaz() ve bilgi(int a, int b) iki adet metot tanımlanmıştır. BilgDestekli interface sınıfı FenOgr isimli sınıfa implement edilmiştir. Bu sebeple FenOgr isimli sınıfımızda bilgisayardaYaz() ve bilgi(int a,int b) olan bu iki metot tanımlanarak bu metotların içi doldurulmak zorundadır.
 
 
 package abstractSınıflar;
