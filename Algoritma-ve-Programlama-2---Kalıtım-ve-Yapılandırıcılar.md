@@ -122,3 +122,61 @@ public class OgrDene {
         System.out.println("sayim "+sayi);
     }
 }
+
+
+
+
+YAPILANDIRICILAR 
+Bu örnekte ise 4 adet sınıfımız bulunmaktadır. Bu sınıflardan ilki Peynir sınıfımız bu sınıfın parametreli bir yapılandırıcısı bulunmaktadır. Tabak isimli sınıfımızda ise yine parametreli yapılandırıcı bulunmaktadır ve ayrıca static ve static olmayan iki ayrı nesne oluşturulmuştur. Catal isimli sınıfta ise parametreli yapılandırıcı bulunmaktadır. Son sınıfımızda ise static ve static olmayan nesneler, yapılandırıcı ve normal bir metot bulunmaktadır. 
+Bu örneğimizde dikkat edilecek nokta ise nesnelerin hangi sırada çalışacağıdır.
+Çalışma sırası ise önce static olan nesneler sonra normal nesneler sonra ise yapılandırıcı metotlar en son ise normal metotlarımız çalıştırılmaktadır.
+Aşağıdaki örneği çalıştırarak nasıl bir sıralama ile çalıştığını daha net görebilirsiniz :)
+
+class Peynir {
+  public Peynir(int i, String tur) {
+  System.out.println("Peynir ("+i+") -->" + tur);
+  }
+}
+ 
+class Tabak {
+  public Tabak(int i, String tur) {
+      System.out.println("Tabak ("+i+") -->" + tur);
+  }
+  static Peynir p1 = new Peynir(1,"statik alan");
+  Peynir p2 = new Peynir(2,"statik-olmayan alan");
+} 
+ 
+class Catal {
+  public Catal(int i , String tur) {
+      System.out.println("Catal ("+i+") --> " + tur);
+  }
+}
+ 
+public class Kahvalti {
+  static Catal c1 = new Catal(1,"statik alan");    // dikkat!
+ 
+  public Kahvalti() {
+      System.out.println("Kahvalti() yapilandirici");
+  }
+ 
+  Tabak t1 = new Tabak(1,"statik-olmayan alan");   // dikkat!
+ 
+  public void islemTamam() {
+      System.out.println("Islem tamam"); 
+  }
+ 
+  static Catal c2 = new Catal(2,"statik alan");   // dikkat!
+ 
+  public static void main (String args[] ) throws Exception {
+      Kahvalti d = new Kahvalti();
+      d.islemTamam();
+  }
+ 
+  static Tabak t4 = new Tabak(4,"statik alan");    // dikkat!
+  static Tabak t5 = new Tabak(5,"statik alan");    // dikkat!
+}
+ 
+
+
+
+
